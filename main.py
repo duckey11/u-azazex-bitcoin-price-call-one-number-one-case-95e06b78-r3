@@ -14,7 +14,7 @@ TEXT = (
     "$42,500; reclaimed $44,886 (23:00 UTC), Fear & Greed 4, record low. "
     "$51,802-$42,500 fall: 50% retracement $47,151, "
     "$47,000 sits just under it. "
-    "Void on hourly close below $42,500."
+    "Dead on hourly close below $42,500."
 )
 
 
